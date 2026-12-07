@@ -5,7 +5,7 @@
   "description": "Repository maintenance tooling for cleanup-github-copilot-chats.",
   "license": "MIT",
   "devDependencies": {
-    "cspell": "10.5.2",
+    "cspell": "10.6.0",
     "markdown-table-formatter": "2.1.0",
     "markdownlint-cli2": "0.24.2"
   },
